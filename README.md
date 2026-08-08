@@ -1,16 +1,40 @@
-## Hi there 👋
+# 👋 Olá! Eu sou a Nathalia
 
-<!--
-**Nathsiln/Nathsiln** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de **Ciência de Dados** e começando minha jornada no mundo da tecnologia.
 
-Here are some ideas to get you started:
+## 🌱 Sobre mim
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Estou iniciando meus estudos em **Ciência de Dados** e construindo minha base em programação, dados e tecnologia.
+
+Tenho como objetivo aprender cada vez mais, desenvolver projetos e transformar meus conhecimentos em experiências práticas.
+
+## 📚 Atualmente estudando
+
+- 🐍 Python
+- 📊 Ciência de Dados
+- 🗃️ Git e GitHub
+- 🤖 Machine Learning
+- 🧠 Fundamentos de Inteligência Artificial
+
+## 🎯 Meus objetivos
+
+- Aprender programação
+- Desenvolver uma boa base em Ciência de Dados
+- Criar meus primeiros projetos
+- Aprender a trabalhar com dados
+- Explorar Machine Learning
+- Construir meu portfólio
+
+## 🚀 Minha jornada
+
+Este perfil vai acompanhar minha evolução nos estudos.
+
+Aqui pretendo compartilhar meus projetos, aprendizados e experiências enquanto avanço na minha jornada em **Ciência de Dados**.
+
+> 🌱 Todo especialista um dia começou do zero.
+
+---
+
+✨ Obrigada por visitar meu perfil!
+
+**Nathalia | Data Science Student** 📊🐍
