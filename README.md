@@ -10,10 +10,8 @@ Tenho como objetivo aprender cada vez mais, desenvolver projetos e transformar m
 
 ## 📚 Atualmente estudando
 
-- 🐍 Python
 - 📊 Ciência de Dados
 - 🗃️ Git e GitHub
-- 🤖 Machine Learning
 - 🧠 Fundamentos de Inteligência Artificial
 
 ## 🎯 Meus objetivos
